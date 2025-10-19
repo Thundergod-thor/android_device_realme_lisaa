@@ -74,7 +74,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/mnld',
         'vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so',
         'vendor/lib64/liboplus_mtkcam_lightsensorprovider.so',
-        'vendor/lib64/mt6983/libaalservice.so'
+        'vendor/lib64/mt6895/libaalservice.so'
     ): blob_fixup()
         .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so'),
     'vendor/lib64/hw/audio.primary.mediatek.so': blob_fixup()
@@ -125,8 +125,8 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'vitamin',
-    'oneplus',
+    'lisaa',
+    'realme',
     add_firmware_proprietary_file=True,
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
